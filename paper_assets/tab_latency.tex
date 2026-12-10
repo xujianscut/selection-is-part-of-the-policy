@@ -1,0 +1,18 @@
+\begin{tabular}{l rrrrrr}
+\toprule
+\multicolumn{7}{l}{\textit{DV$^\star$ planner (antmaze-medium-play)}} \\
+$N$ & 1 & 5 & 10 & 50 & 200 & 500 \\
+argmax (ms) & 28.5 & 27.6 & 28.3 & 46.8 & 132.4 & 311.9 \\
+soft (ms) & 28.7 & 31.5 & 26.5 & 51.3 & 136.1 & 314.8 \\
+\midrule
+\multicolumn{7}{l}{\textit{DV$^\star$ planner (kitchen-partial)}} \\
+$N$ & 1 & 5 & 10 & 50 & 200 & 500 \\
+argmax (ms) & 8.6 & 9.6 & 7.8 & 10.7 & 31.6 & 70.2 \\
+soft (ms) & 9.3 & 9.8 & 9.0 & 10.9 & 32.2 & 70.9 \\
+\midrule
+\multicolumn{7}{l}{\textit{flow policy (OGBench)}} \\
+$N$ & 1 & 4 & 16 & 64 & 256 &  \\
+argmax (ms) & 7.8 & 5.8 & 12.0 & 6.1 & 6.6 &  \\
+soft (ms) & 7.9 & 8.1 & 8.2 & 12.8 & 6.7 &  \\
+\bottomrule
+\end{tabular}

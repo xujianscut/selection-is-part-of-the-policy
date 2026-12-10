@@ -394,6 +394,18 @@
    "mean_gap": -6.48888888888889,
    "pg_sig_wins": 4,
    "dv_sig_wins": 8
-  }
+  },
+  "cap50": {
+   "mean_gap": 2.500000000000001,
+   "pg_sig_wins": 7,
+   "dv_sig_wins": 1
+  },
+  "cap10": {
+   "mean_gap": 6.944444444444444,
+   "pg_sig_wins": 10,
+   "dv_sig_wins": 1
+  },
+  "n500_tasks": 10,
+  "n500_gain_over_best_le50": 3.1099999999999994
  }
 }

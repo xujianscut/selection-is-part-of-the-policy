@@ -80,12 +80,12 @@ t3 = json.load(open(D + 'pg_published/pg_table3.json'))
 envs = [('kitchen-mixed', 'kitchen-mixed-v0'), ('kitchen-partial', 'kitchen-partial-v0'), ('antmaze-medium-play', 'antmaze-medium-play-v2'),
         ('antmaze-large-play', 'antmaze-large-play-v2'), ('maze2d-large', 'maze2d-large-v1')]
 L = ["\\begin{tabular}{l cc c cc c}", "\\toprule", " & \\multicolumn{2}{c}{DV$^\\star$, $N{=}50$, argmax} & & \\multicolumn{2}{c}{PG (released code)} & \\\\",
-     "\\cmidrule(lr){2-3}\\cmidrule(lr){5-6}", "Task & reported & ours (5 seeds) & & reported & ours (3 seeds) & PG$-$DV$^\\star$ (ours, paired) \\\\", "\\midrule"]
+     "\\cmidrule(lr){2-3}\\cmidrule(lr){5-6}", "Task & reported & ours (5 seeds) & & reported & ours (5 seeds) & PG$-$DV$^\\star$ (ours, paired) \\\\", "\\midrule"]
 for short, full in envs:
     dv = fin[('dv', short)]; pg = fin[('pg', short)]
-    assert sorted(dv) == [0, 1, 2, 3, 4] and sorted(pg) == [0, 1, 2], (short, sorted(dv), sorted(pg))
-    dvv = np.array([dv[s] for s in range(5)]); pgv = np.array([pg[s] for s in range(3)])
-    diff = pgv - dvv[:3]
+    assert sorted(dv) == [0, 1, 2, 3, 4] and sorted(pg) == [0, 1, 2, 3, 4], (short, sorted(dv), sorted(pg))
+    dvv = np.array([dv[s] for s in range(5)]); pgv = np.array([pg[s] for s in range(5)])
+    diff = pgv - dvv
     rep_dv, rep_pg = t3[full]['DV*_N50'], t3[full]['PG']
     L.append(f"{short} & {rep_dv[0]:.1f} & {pm1(dvv)} & & {rep_pg[0]:.1f} & {pm1(pgv)} & " + "/".join(f"{d:+.0f}" for d in diff) + " \\\\")
     NUMS[f"repro_{short}"] = dict(dv=dvv.tolist(), pg=pgv.tolist(), rep_dv=rep_dv, rep_pg=rep_pg)

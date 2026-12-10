@@ -1,0 +1,14 @@
+{"env": "kitchen-partial-v0", "seed": 1, "N": 500, "rule": "soft", "T": 1.0, "ret": 78.5, "se": 2.291833327273168, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 2, "N": 500, "rule": "soft", "T": 1.0, "ret": 71.25, "se": 1.8498310733685925, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 4, "N": 500, "rule": "soft", "T": 1.0, "ret": 77.0, "se": 1.7564168070250297, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 3, "N": 500, "rule": "soft", "T": 1.0, "ret": 75.0, "se": 1.5, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 1, "N": 500, "rule": "soft", "T": 0.25, "ret": 69.25, "se": 2.825221230275605, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 4, "N": 500, "rule": "soft", "T": 0.25, "ret": 76.5, "se": 2.313547060251855, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 0, "N": 500, "rule": "soft", "T": 0.25, "ret": 74.75, "se": 2.7725214156071005, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 0, "N": 500, "rule": "soft", "T": 2.0, "ret": 65.0, "se": 1.9039432764659772, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 3, "N": 500, "rule": "soft", "T": 0.25, "ret": 75.5, "se": 1.2737739202856997, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 2, "N": 500, "rule": "soft", "T": 0.25, "ret": 78.5, "se": 1.2257650672131262, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 3, "N": 500, "rule": "soft", "T": 2.0, "ret": 67.0, "se": 1.6537835408541226, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 2, "N": 500, "rule": "soft", "T": 2.0, "ret": 68.25, "se": 1.575396775418815, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 1, "N": 500, "rule": "soft", "T": 2.0, "ret": 69.5, "se": 2.1960191255997747, "episodes": 100}
+{"env": "kitchen-partial-v0", "seed": 4, "N": 500, "rule": "soft", "T": 2.0, "ret": 65.5, "se": 1.5724185193516387, "episodes": 100}

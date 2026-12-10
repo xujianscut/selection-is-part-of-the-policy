@@ -1,0 +1,70 @@
+$HOME/.local_bonsel/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$HOME/.local_bonsel/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$HOME/bonsel/bonsel_gen.py:99: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  _cst = torch.load(args.critic_ckpt, map_location=dev)
+it 0 lgen 1.1737 0s
+it 50000 lgen 0.0376 175s
+it 100000 lgen 0.0407 354s
+it 150000 lgen 0.0562 534s
+it 200000 lgen 0.0334 715s
+it 250000 lgen 0.0326 896s
+it 300000 lgen 0.0295 1084s
+it 350000 lgen 0.0360 1267s
+it 400000 lgen 0.0524 1428s
+it 450000 lgen 0.0297 1589s
+offline {"N": 1, "q_select_heads": -110.03993225097656, "q_heldout_heads": -111.6578140258789}
+offline {"N": 2, "q_select_heads": -109.86482238769531, "q_heldout_heads": -111.61931610107422}
+offline {"N": 4, "q_select_heads": -109.70098876953125, "q_heldout_heads": -111.61018371582031}
+offline {"N": 8, "q_select_heads": -109.55655670166016, "q_heldout_heads": -111.57698822021484}
+offline {"N": 16, "q_select_heads": -109.4327392578125, "q_heldout_heads": -111.56285858154297}
+offline {"N": 32, "q_select_heads": -109.30004119873047, "q_heldout_heads": -111.5436019897461}
+offline {"N": 64, "q_select_heads": -109.20616912841797, "q_heldout_heads": -111.53011322021484}
+offline {"N": 128, "q_select_heads": -109.0902099609375, "q_heldout_heads": -111.5215072631836}
+offline {"N": 256, "q_select_heads": -109.0, "q_heldout_heads": -111.5050048828125}
+$HOME/.local_bonsel/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$HOME/.local_bonsel/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 1, "rule": "mean", "success": 0.0, "success_se": 0.0, "ret": -994.08, "q_selected": -110.04962370300294, "q_sd_selected": 10.453236701965333, "q_heldout": -111.15536961364747}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 2, "rule": "mean", "success": 0.1, "success_se": 0.04285714285714286, "ret": -847.72, "q_selected": -93.10018281074991, "q_sd_selected": 14.24533494003658, "q_heldout": -94.89176508302877}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 2, "rule": "lcb2", "success": 0.0, "success_se": 0.0, "ret": -993.16, "q_selected": -109.85150914001464, "q_sd_selected": 9.11581742286682, "q_heldout": -110.05386349487304}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 2, "rule": "min", "success": 0.0, "success_se": 0.0, "ret": -962.66, "q_selected": -104.32536262512207, "q_sd_selected": 11.101552978515626, "q_heldout": -106.33484059143066}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 2, "rule": "xfit", "success": 0.04, "success_se": 0.027994168488950606, "ret": -930.66, "q_selected": -100.71486835011666, "q_sd_selected": 15.543891807099513, "q_heldout": -108.75798612943572}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 2, "rule": "soft1", "success": 0.02, "success_se": 0.019999999999999993, "ret": -944.92, "q_selected": -103.74739304657547, "q_sd_selected": 12.920651368675667, "q_heldout": -106.15318795245466}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 4, "rule": "mean", "success": 0.1, "success_se": 0.04285714285714286, "ret": -868.8, "q_selected": -93.63808790143058, "q_sd_selected": 12.893768506203307, "q_heldout": -95.68024180584628}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 4, "rule": "lcb2", "success": 0.02, "success_se": 0.019999999999999993, "ret": -966.52, "q_selected": -104.00299365218446, "q_sd_selected": 8.84657285066523, "q_heldout": -104.49153232111124}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 4, "rule": "min", "success": 0.0, "success_se": 0.0, "ret": -945.6, "q_selected": -101.83280644226075, "q_sd_selected": 10.134744546890259, "q_heldout": -102.22229040527344}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 4, "rule": "xfit", "success": 0.0, "success_se": 0.0, "ret": -923.6, "q_selected": -96.35028480529785, "q_sd_selected": 15.969356781005859, "q_heldout": -105.59554244995117}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 4, "rule": "soft1", "success": 0.06, "success_se": 0.033926691677251195, "ret": -895.96, "q_selected": -94.5550229755367, "q_sd_selected": 13.590763857804385, "q_heldout": -97.74358191327973}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 8, "rule": "mean", "success": 0.04, "success_se": 0.027994168488950606, "ret": -870.52, "q_selected": -90.1643187907614, "q_sd_selected": 13.843118887345678, "q_heldout": -92.71313386951545}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 8, "rule": "lcb2", "success": 0.0, "success_se": 0.0, "ret": -973.84, "q_selected": -106.73250688171387, "q_sd_selected": 8.217837187767028, "q_heldout": -107.39543740844726}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 8, "rule": "min", "success": 0.0, "success_se": 0.0, "ret": -941.08, "q_selected": -99.49806622314453, "q_sd_selected": 9.579622274398803, "q_heldout": -99.73270434570313}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 8, "rule": "xfit", "success": 0.04, "success_se": 0.027994168488950606, "ret": -926.44, "q_selected": -100.14182444615186, "q_sd_selected": 13.420571014584093, "q_heldout": -107.11103620788855}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 8, "rule": "soft1", "success": 0.14, "success_se": 0.0495695759225642, "ret": -861.78, "q_selected": -91.90359323715757, "q_sd_selected": 13.52609480231277, "q_heldout": -94.0770237378753}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 16, "rule": "mean", "success": 0.06, "success_se": 0.033926691677251195, "ret": -908.84, "q_selected": -99.69059111067972, "q_sd_selected": 13.226139040027816, "q_heldout": -101.80953772381861}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 16, "rule": "lcb2", "success": 0.02, "success_se": 0.019999999999999993, "ret": -981.06, "q_selected": -107.17322788816045, "q_sd_selected": 8.06321651155657, "q_heldout": -108.5456479058554}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 16, "rule": "min", "success": 0.0, "success_se": 0.0, "ret": -999.36, "q_selected": -110.17464750671387, "q_sd_selected": 9.250957683563232, "q_heldout": -111.25534680175781}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 16, "rule": "xfit", "success": 0.02, "success_se": 0.019999999999999993, "ret": -939.66, "q_selected": -101.7122298990828, "q_sd_selected": 12.752163180126, "q_heldout": -107.40105845463421}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 16, "rule": "soft1", "success": 0.12, "success_se": 0.04642307659791976, "ret": -846.58, "q_selected": -92.60855506489247, "q_sd_selected": 13.667679960957235, "q_heldout": -94.23914349152011}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 32, "rule": "mean", "success": 0.02, "success_se": 0.02, "ret": -918.72, "q_selected": -95.78903558587075, "q_sd_selected": 13.610290147212703, "q_heldout": -99.34645800018095}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 32, "rule": "lcb2", "success": 0.0, "success_se": 0.0, "ret": -992.36, "q_selected": -108.61855786132813, "q_sd_selected": 7.800762128829956, "q_heldout": -108.87137342834473}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 32, "rule": "min", "success": 0.02, "success_se": 0.019999999999999993, "ret": -947.02, "q_selected": -103.78571014120206, "q_sd_selected": 8.775168478230789, "q_heldout": -104.87616708861796}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 32, "rule": "xfit", "success": 0.02, "success_se": 0.02, "ret": -937.5, "q_selected": -99.84978885228843, "q_sd_selected": 12.649460879956813, "q_heldout": -104.49584027207341}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 32, "rule": "soft1", "success": 0.1, "success_se": 0.04285714285714286, "ret": -881.96, "q_selected": -95.1337571877193, "q_sd_selected": 12.545865904156708, "q_heldout": -96.06834493021314}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 64, "rule": "mean", "success": 0.0, "success_se": 0.0, "ret": -952.26, "q_selected": -101.21881002807618, "q_sd_selected": 11.63342958831787, "q_heldout": -102.94803900146485}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 64, "rule": "lcb2", "success": 0.0, "success_se": 0.0, "ret": -987.08, "q_selected": -109.33714085388183, "q_sd_selected": 7.233593065261841, "q_heldout": -109.47051916503906}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 64, "rule": "min", "success": 0.02, "success_se": 0.019999999999999993, "ret": -959.94, "q_selected": -104.8751684753949, "q_sd_selected": 9.505599257142068, "q_heldout": -105.74399146615777}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 64, "rule": "xfit", "success": 0.0, "success_se": 0.0, "ret": -975.38, "q_selected": -102.8799440612793, "q_sd_selected": 12.242173194885254, "q_heldout": -108.09515632629395}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 64, "rule": "soft1", "success": 0.12, "success_se": 0.04642307659791978, "ret": -848.7, "q_selected": -91.10538299600462, "q_sd_selected": 13.088671695612176, "q_heldout": -92.6476811154332}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 128, "rule": "mean", "success": 0.0, "success_se": 0.0, "ret": -977.36, "q_selected": -104.13870819091797, "q_sd_selected": 12.969602308273316, "q_heldout": -106.406730758667}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 128, "rule": "lcb2", "success": 0.0, "success_se": 0.0, "ret": -974.64, "q_selected": -107.79263061523437, "q_sd_selected": 7.344620512008667, "q_heldout": -108.30299058532715}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 128, "rule": "min", "success": 0.0, "success_se": 0.0, "ret": -979.9, "q_selected": -107.007330078125, "q_sd_selected": 9.098476240158082, "q_heldout": -108.50983549499512}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 128, "rule": "xfit", "success": 0.0, "success_se": 0.0, "ret": -978.88, "q_selected": -104.6601316986084, "q_sd_selected": 11.220620542526245, "q_heldout": -109.1652586517334}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 128, "rule": "soft1", "success": 0.14, "success_se": 0.0495695759225642, "ret": -826.28, "q_selected": -91.10378431065405, "q_sd_selected": 12.775205689260517, "q_heldout": -92.11005703763284}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 256, "rule": "mean", "success": 0.0, "success_se": 0.0, "ret": -982.72, "q_selected": -101.28438107299804, "q_sd_selected": 12.962775352478028, "q_heldout": -103.41003959655762}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 256, "rule": "lcb2", "success": 0.0, "success_se": 0.0, "ret": -1000.0, "q_selected": -110.40045510864257, "q_sd_selected": 7.455594427108765, "q_heldout": -110.68978030395508}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 256, "rule": "min", "success": 0.0, "success_se": 0.0, "ret": -970.38, "q_selected": -105.44941734313964, "q_sd_selected": 9.235341430664063, "q_heldout": -106.63327101135253}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 256, "rule": "xfit", "success": 0.0, "success_se": 0.0, "ret": -967.88, "q_selected": -103.69127317810059, "q_sd_selected": 12.044321969985962, "q_heldout": -108.87594264221191}
+{"env": "cube-double-play-singletask-v0", "seed": 1, "N": 256, "rule": "soft1", "success": 0.1, "success_se": 0.04285714285714286, "ret": -917.2, "q_selected": -94.60172025659826, "q_sd_selected": 14.182526470782419, "q_heldout": -97.63891667729042}

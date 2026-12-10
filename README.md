@@ -11,10 +11,13 @@ Generative policies and diffusion planners are often deployed with a selection s
 | `ogbench/bonsel.py` | OGBench study (Section 4): flow behavior-cloning generator, 10-head IQL critic with episode-split heads, evaluation of all selection rules over `N` |
 | `ogbench/logs/` | Training and evaluation logs of the OGBench runs (5 tasks, seeds 0 to 4 for the three main tasks) |
 | `ogbench/diag.py` | Trajectory diagnostics: empirical calibration curve by exact branching rollouts, and distance of visited states to the data |
-| `ogbench/logs_diag_emaq/` | Logs of the diagnostics and of the EMaQ-critic runs |
-| `d4rl/pg_9526eb9.patch` | Patch for [ku-dmlab/PG](https://github.com/ku-dmlab/PG) at commit `9526eb9` (MIT license) used in Sections 5 and 6 |
-| `d4rl/scripts/` | Launch scripts for DV* training, PG training and the `N` x rule sweeps |
-| `d4rl/logs/`, `d4rl/sweep_logs/` | Training and evaluation logs for DV* (5 seeds) and PG (3 seeds) on D4RL |
+| `ogbench/diag_largeN.py` | The same branching diagnostic started from states visited by a large-`N` argmax policy (`--Na 256`) |
+| `ogbench/bonsel_gen.py` | Other generator classes (Section 5): trains a Gaussian or DDPM behavior-cloning policy and evaluates it with the fixed IQL critic of `bonsel.py` |
+| `ogbench/latency_flow.py` | Per-decision latency of the flow policy as a function of `N` |
+| `ogbench/logs_diag_emaq/`, `ogbench/logs_rev/` | Logs of the diagnostics and EMaQ-critic runs, and of the generator, temperature and large-`N` branching runs |
+| `d4rl/pg_9526eb9.patch` | Patch for [ku-dmlab/PG](https://github.com/ku-dmlab/PG) at commit `9526eb9` (MIT license) used in Sections 6 and 7 |
+| `d4rl/scripts/` | Launch scripts for DV* training, PG training, the `N` x rule sweeps, the temperature sweep (`sweep3b.py`) and the latency measurement (`latency_dv.py`) |
+| `d4rl/logs/`, `d4rl/sweep_logs/` | Training and evaluation logs for DV* (5 seeds) and PG (5 seeds) on D4RL |
 | `results/` | Raw results: OGBench evaluation and offline-diagnostic JSON, D4RL final evaluations and sweeps, numbers parsed from the PG paper |
 | `analysis/` | Scripts that turn `results/` into the paper's tables and figures (`paper_assets/`), plus a Monte Carlo check of the theory |
 
@@ -22,11 +25,12 @@ Generative policies and diffusion planners are often deployed with a selection s
 
 ```bash
 pip install numpy matplotlib
-python analysis/make_tables.py        # Tables 2, 4, 5 -> paper_assets/
-python analysis/budget_table.py       # Table 3 (budget-matched comparison) -> paper_assets/
-python analysis/make_figs.py          # Figures 1, 2 -> paper_assets/
-python analysis/make_diag.py          # Figures 2-3 and the EMaQ table (diagnostics, second critic family)
-python analysis/verify_theory.py      # Monte Carlo check of Theorem 1, Propositions 2 and 4
+python analysis/make_tables.py        # OGBench tables, offline estimates, D4RL reproduction
+python analysis/budget_table.py       # budget-matched and compute-capped comparison with PG
+python analysis/make_figs.py          # N-curves on OGBench and D4RL
+python analysis/make_diag.py          # second critic family (figure and table)
+python analysis/make_rev.py diag temp temp_d4rl gen latency   # diagnostics, temperature tables, other generators, latency
+python analysis/verify_theory.py      # Monte Carlo check of the theory
 ```
 
 All scripts assert that their inputs are complete (for example, five seeds per configuration) and fail otherwise.

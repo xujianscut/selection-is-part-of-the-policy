@@ -1,0 +1,14 @@
+\begin{tabular}{l ccc ccc ccc}
+\toprule
+ & \multicolumn{3}{c}{cube-single} & \multicolumn{3}{c}{cube-double} & \multicolumn{3}{c}{scene} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Rule & $N{=}16$ & $N{=}64$ & $N{=}256$ & $N{=}16$ & $N{=}64$ & $N{=}256$ & $N{=}16$ & $N{=}64$ & $N{=}256$ \\
+\midrule
+argmax & 0.93{\scriptsize$\pm$0.02} & 0.81{\scriptsize$\pm$0.02} & 0.72{\scriptsize$\pm$0.06} & 0.16{\scriptsize$\pm$0.01} & 0.09{\scriptsize$\pm$0.02} & 0.03{\scriptsize$\pm$0.02} & 0.01{\scriptsize$\pm$0.01} & 0.00{\scriptsize$\pm$0.00} & 0.00{\scriptsize$\pm$0.00} \\
+soft, $T{=}0.3$ & 0.93{\scriptsize$\pm$0.02} & 0.87{\scriptsize$\pm$0.05} & 0.81{\scriptsize$\pm$0.05} & 0.25{\scriptsize$\pm$0.02} & 0.12{\scriptsize$\pm$0.02} & 0.08{\scriptsize$\pm$0.04} & 0.01{\scriptsize$\pm$0.01} & 0.00{\scriptsize$\pm$0.00} & 0.00{\scriptsize$\pm$0.00} \\
+soft, $T{=}0.5$ & 0.92{\scriptsize$\pm$0.04} & 0.93{\scriptsize$\pm$0.03} & 0.90{\scriptsize$\pm$0.03} & 0.23{\scriptsize$\pm$0.04} & 0.23{\scriptsize$\pm$0.02} & 0.22{\scriptsize$\pm$0.03} & 0.04{\scriptsize$\pm$0.00} & 0.01{\scriptsize$\pm$0.01} & 0.01{\scriptsize$\pm$0.01} \\
+soft, $T{=}1$ & 0.86{\scriptsize$\pm$0.02} & 0.89{\scriptsize$\pm$0.04} & 0.83{\scriptsize$\pm$0.04} & 0.27{\scriptsize$\pm$0.04} & 0.26{\scriptsize$\pm$0.05} & 0.28{\scriptsize$\pm$0.05} & 0.17{\scriptsize$\pm$0.02} & 0.18{\scriptsize$\pm$0.02} & 0.14{\scriptsize$\pm$0.01} \\
+soft, $T{=}2$ & 0.77{\scriptsize$\pm$0.04} & 0.80{\scriptsize$\pm$0.02} & 0.77{\scriptsize$\pm$0.10} & 0.04{\scriptsize$\pm$0.01} & 0.16{\scriptsize$\pm$0.00} & 0.14{\scriptsize$\pm$0.06} & 0.23{\scriptsize$\pm$0.05} & 0.29{\scriptsize$\pm$0.02} & 0.17{\scriptsize$\pm$0.03} \\
+soft, $T{=}5$ & 0.39{\scriptsize$\pm$0.09} & 0.33{\scriptsize$\pm$0.05} & 0.35{\scriptsize$\pm$0.05} & 0.01{\scriptsize$\pm$0.01} & 0.01{\scriptsize$\pm$0.01} & 0.00{\scriptsize$\pm$0.00} & 0.05{\scriptsize$\pm$0.01} & 0.07{\scriptsize$\pm$0.02} & 0.09{\scriptsize$\pm$0.01} \\
+\bottomrule
+\end{tabular}

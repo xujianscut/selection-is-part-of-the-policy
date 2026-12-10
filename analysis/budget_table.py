@@ -24,9 +24,18 @@ for name, pa, pb in [('reported', 'pg_best', 'dv50'), ('matched', 'pg_best', 'dv
     ds = [gap(r[pa], r[pb]) for r in rows]
     out[name] = dict(mean_gap=float(np.mean([d for d, _ in ds])), pg_sig_wins=int(sum(bool(d > 0 and s) for d, s in ds)),
                      dv_sig_wins=int(sum(bool(d < 0 and s) for d, s in ds)))
+# compute-capped variants (revision, R2.4): DV* restricted to N<=50 and N<=10
+for name, cap in [('cap50', NS[:4]), ('cap10', NS[:3])]:
+    ds = []
+    for t in t3:
+        k = max(cap, key=lambda c: t3[t][c][0]); ds.append(gap(t3[t]['PG'], t3[t][k]))
+    out[name] = dict(mean_gap=float(np.mean([d for d, _ in ds])), pg_sig_wins=int(sum(bool(d > 0 and s) for d, s in ds)),
+                     dv_sig_wins=int(sum(bool(d < 0 and s) for d, s in ds)))
+g500 = [t3[t]['DV*_N500'][0] - max(t3[t][c][0] for c in NS[:4]) for t in t3 if max(NS, key=lambda c: t3[t][c][0]) == 'DV*_N500']
+out['n500_tasks'] = len(g500); out['n500_gain_over_best_le50'] = float(np.mean(g500))
 json.dump(dict(rows=rows, summary=out), open(D + 'pg_published/budget_summary.json', 'w'), indent=1)
 for k, v in out.items():
-    print(k, {a: round(b, 2) if isinstance(b, float) else b for a, b in v.items()})
+    print(k, v if not isinstance(v, dict) else {a: round(b, 2) if isinstance(b, float) else b for a, b in v.items()})
 # LaTeX table
 short = lambda t: (t.replace('-v2', '').replace('-v1', '').replace('-v0', '').replace('medium-replay', 'm-r')
                    .replace('medium-expert', 'm-e').replace('medium', 'm').replace('large', 'l').replace('umaze', 'u')

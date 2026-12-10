@@ -1,0 +1,33 @@
+$HOME/.local_bonsel/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$HOME/.local_bonsel/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$HOME/bonsel/diag2.py:78: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  st = torch.load(args.ckpt, map_location=dev)
+episode 0: T=48 anchors=1 branches=6
+episode 1: T=38 anchors=0 branches=0
+episode 2: T=195 anchors=8 branches=48
+episode 3: T=51 anchors=1 branches=6
+episode 4: T=59 anchors=1 branches=6
+episode 5: T=46 anchors=1 branches=6
+episode 6: T=56 anchors=1 branches=6
+episode 7: T=200 anchors=8 branches=48
+episode 8: T=44 anchors=1 branches=6
+episode 9: T=65 anchors=2 branches=12
+episode 10: T=46 anchors=1 branches=6
+episode 11: T=200 anchors=8 branches=48
+episode 12: T=55 anchors=1 branches=6
+episode 13: T=51 anchors=1 branches=6
+episode 14: T=53 anchors=1 branches=6
+episode 15: T=200 anchors=8 branches=48
+episode 16: T=44 anchors=1 branches=6
+episode 17: T=54 anchors=1 branches=6
+episode 18: T=54 anchors=1 branches=6
+episode 19: T=200 anchors=8 branches=48
+anchor_nn 2.3182014432820406
+calib 0.5 {'success': np.float64(0.509090909090909), 'success_se': np.float64(0.06803013430498075), 'qpred': np.float64(-27.823503737016157), 'n': 55}
+calib 0.75 {'success': np.float64(0.6545454545454545), 'success_se': np.float64(0.06470956516382613), 'qpred': np.float64(-27.010595772483132), 'n': 55}
+calib 0.9 {'success': np.float64(0.6), 'success_se': np.float64(0.06666666666666667), 'qpred': np.float64(-26.740079845081677), 'n': 55}
+calib 0.97 {'success': np.float64(0.5454545454545454), 'success_se': np.float64(0.06775963568181181), 'qpred': np.float64(-26.118434455178), 'n': 55}
+calib 0.99 {'success': np.float64(0.509090909090909), 'success_se': np.float64(0.06803013430498077), 'qpred': np.float64(-25.944895033402876), 'n': 55}
+calib 1.0 {'success': np.float64(0.4727272727272727), 'success_se': np.float64(0.06794008776080905), 'qpred': np.float64(-25.58043029091575), 'n': 55}

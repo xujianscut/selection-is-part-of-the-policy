@@ -1,0 +1,10 @@
+{"model": "flow policy (OGBench)", "N": 1, "rule": "argmax", "ms_median": 7.846109569072723, "ms_p90": 7.93287269771099, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 1, "rule": "soft", "ms_median": 7.903043180704117, "ms_p90": 29.18593632057309, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 4, "rule": "argmax", "ms_median": 5.77361136674881, "ms_p90": 8.018699567764997, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 4, "rule": "soft", "ms_median": 8.13345704227686, "ms_p90": 25.37597613409163, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 16, "rule": "argmax", "ms_median": 12.043938040733337, "ms_p90": 35.63334112986922, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 16, "rule": "soft", "ms_median": 8.161220233887434, "ms_p90": 29.406325053423643, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 64, "rule": "argmax", "ms_median": 6.080342922359705, "ms_p90": 31.45418940111995, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 64, "rule": "soft", "ms_median": 12.76615634560585, "ms_p90": 38.05901352316141, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 256, "rule": "argmax", "ms_median": 6.624319590628147, "ms_p90": 18.204616755247166, "device": "NVIDIA RTX A6000"}
+{"model": "flow policy (OGBench)", "N": 256, "rule": "soft", "ms_median": 6.674859672784805, "ms_p90": 18.481532391160815, "device": "NVIDIA RTX A6000"}
